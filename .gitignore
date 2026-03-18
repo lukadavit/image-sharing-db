@@ -1,0 +1,12 @@
+# PDF (course subject)
+*.pdf
+
+# Oracle temp files
+*.log
+*.tmp
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

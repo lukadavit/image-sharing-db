@@ -1,0 +1,31 @@
+-- Script de suppression des tables
+-- Base de données : Site de Partage d'Images
+
+SET CONSTRAINTS ALL DEFERRED;
+
+-- Tables d'association
+DROP TABLE Inclut CASCADE CONSTRAINTS;
+DROP TABLE Prefere CASCADE CONSTRAINTS;
+DROP TABLE LikeImage CASCADE CONSTRAINTS;
+DROP TABLE Commente CASCADE CONSTRAINTS;
+DROP TABLE EstMarquee CASCADE CONSTRAINTS;
+
+-- Tables dépendantes
+DROP TABLE Image CASCADE CONSTRAINTS;
+DROP TABLE ImageArchivee CASCADE CONSTRAINTS;
+DROP TABLE Album CASCADE CONSTRAINTS;
+DROP TABLE Newsletter CASCADE CONSTRAINTS;
+
+-- Tables de référence
+DROP TABLE Label CASCADE CONSTRAINTS;
+DROP TABLE Categorie CASCADE CONSTRAINTS;
+DROP TABLE Utilisateur CASCADE CONSTRAINTS;
+
+-- Séquences
+DROP SEQUENCE seq_utilisateur;
+DROP SEQUENCE seq_categorie;
+DROP SEQUENCE seq_label;
+DROP SEQUENCE seq_album;
+DROP SEQUENCE seq_image;
+DROP SEQUENCE seq_image_archivee;
+DROP SEQUENCE seq_newsletter;
